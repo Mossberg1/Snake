@@ -1,0 +1,4 @@
+obj/
+bin/
+*.dSYM/
+.DS_Store
